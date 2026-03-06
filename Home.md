@@ -16,12 +16,14 @@ operand instructions and the halt instruction. There is also a part 1 testbench 
 instantiate your top-level SISC.v file and provide it with the reset and clock signals, as well as
 supply a set of simulated instructions to the Datapath. The test bench file also contains
 comments about the expected register file contents you should see when you run the simulation.
+
 Phase 2: Starting with your phase 1 design, you are to add the instruction memory, program
 counter, and instruction register to the design. The control unit is modified to add instruction
 fetch to the overall operation and implement the jump and branch instructions. The phase 2
 testbench only supplies the clock and reset signals to the top-level SISC.v file. The same
 instructions as in phase 1 are now contained in the instruction memory. The simulation results
 with respect to the final register file contents and status should be the same as in phase 1.
+
 Phase 3: Starting with your phase 2 design, you are to add the data memory to the design. You
 are to modify the control unit to add the basic load (LDX and LDA) and store (SDX and STA)
 instructions. The phase 3 testbench is unchanged from phase 2, but the instruction memory is
@@ -30,6 +32,7 @@ register file contents and status should be the same as in phases 1 and 2, plus 
 load and store instruction results. Additionally, you are to write two simple programs, one to
 sort data and one to perform a 32-bit by 32-bit multiply. The data memory files for the
 programs are provided.
+
 Phase 4 (extra credit): You are to implement the rest of the load and store instructions and the
 swap instruction in a method of your own design. The phase 4 testbench is unchanged from
 phase 2, but the instruction memory is altered to add the rest of the instructions. The simulation
